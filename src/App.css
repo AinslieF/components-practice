@@ -1,0 +1,100 @@
+@import url('https://fonts.googleapis.com/css2?family=Love+Ya+Like+A+Sister&display=swap');
+
+.page-wrapper {
+  font-family: 'Love Ya Like A Sister', cursive;
+  padding: 20px;
+  text-align: center;
+  background-color: #fff0f6;
+  width: 100vw;
+  min-height: 100vh;
+  box-sizing: border-box;
+}
+
+body {
+  color: #ff69ff;
+}
+
+
+header h1 {
+  color: #d63384;
+  margin-bottom: 30px;
+}
+
+/* Cards layout */
+.card-row {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.person-card {
+  border: 20px solid #ff69b4;
+  padding: 20px;
+  border-radius: 40px;
+  background-color: #ffe6f0;
+  width: 220px;
+  text-align: center;
+  box-shadow: 3px 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.person-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+}
+
+/* GIF styling */
+.person-gif {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  margin-top: 10px;
+  border-radius: 10px;
+  animation: float 2s ease-in-out infinite;
+}
+
+/* Floating animation for GIFs */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.fun-fact {
+  margin-top: 8px;
+  font-style: italic;
+  color: #6933d6;
+}
+
+/* Buttons styling */
+.buttons-row {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+button {
+  background-color: #ffe6f0;
+  border: 10px dotted #ff69b4;
+  border-radius: 10px;
+  padding: 10px 20px;
+  font-family: 'Shantell Sans', cursive;
+  cursor: pointer;
+  transition: background-color 0.3s, transform 0.3s;
+  color:#6933d6;
+}
+
+button:hover {
+  background-color: #ff69b4;
+  color: white;
+  transform: scale(1.05);
+}
+
+/* Favorite colors row */
+.favorites {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
